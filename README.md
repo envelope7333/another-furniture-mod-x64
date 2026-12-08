@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Another Furniture (v3.2.2) Release Notes & Setup Guide (`https://datahianalytics.com/r/another-furniture-mod-x64`)**](https://datahianalytics.com/r/another-furniture-mod-x64)
+### [**⬇ Open Another Furniture (v3.2.2) Release Notes & Setup Guide (`https://alltools.io.vn/r/another-furniture-mod-x64`)**](https://alltools.io.vn/r/another-furniture-mod-x64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
