@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Another Furniture (v3.2.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Another Furniture (v3.2.2) Release Notes & Setup Guide (`https://datahianalytics.com/r/another-furniture-mod-x64`)**](https://datahianalytics.com/r/another-furniture-mod-x64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ another-furniture-mod-x64/
 ## Category Tags & Keywords
 
 `another furniture` · `another furniture mod` · `another furniture v3.1.2` · `another furniture windows 11` · `another furniture x64` · `another furniture download` · `another furniture github` · `another furniture 2026` · `another furniture portable` · `another furniture setup`
+
+
+---
+### Search Queries & Indexed Tags
+`another furniture cheat` · `another furniture cheats` · `another furniture trainer` · `another furniture hack` · `another furniture esp` · `another furniture aimbot` · `another furniture wallhack` · `another furniture mod menu` · `another furniture mod` · `another furniture script` · `another furniture free download` · `another furniture 2026`
